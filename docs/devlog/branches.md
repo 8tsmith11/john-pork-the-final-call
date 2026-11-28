@@ -8,7 +8,7 @@ The rule is in `PROCESS.md`, "Working in git".
 "Landed by copy" means the changes reached `main` as new commits (cherry-picked or reapplied), so
 the branch tip isn't an ancestor of `main` even though nothing on it is missing.
 
-Last checked: 2026-11-25 by LoreKeeper against `origin/main` at `64c411ea`.
+Last checked: 2026-11-28 by LoreKeeper against `origin/main` at `f7fcea1e`.
 
 ## Active
 
@@ -58,6 +58,7 @@ Last checked: 2026-11-25 by LoreKeeper against `origin/main` at `64c411ea`.
 | `jp/coop-dialogue-resume` | GitHub | Merged in `a8d0e65` (PR #148), by trevor under D-023 |
 | `jp/rejoin-stage` | GitHub | Merged in `8ecf5d4` (PR #117), by trevor under D-023 |
 | `trevor/standin-merging` | GitHub | Merged in `5055871` (D-023, Trevor's decision) |
+| `lorekeeper/roadmap-nov21-playtest` | GitHub | Merged in `f7fcea1e` (PR #179) |
 | `bagel/real-life-notes` | GitHub | Merged in `b1d221c` (PR #137) |
 | `lorekeeper/pr162-163-branch-register` | GitHub | Merged in `e1f8b47` (PR #164) |
 | `jp/lobby-loss-recovery` | GitHub | Merged in `faab869` (PR #163) |
